@@ -19,3 +19,42 @@ Task tracker has five difference commands for tracking your tasks:
 - `mark[TYPE] [id]` to change the status of a tasks (TODO by default).
 - `mark-in-progress [id]`
 - `mark-done [id]`
+
+## Setup
+1. Clone the repository and change to its folder:
+```
+git clone https://github.com/mishilen/task-tracker
+cd task-tracker
+```
+2. Run the code using:
+```
+# to add a task
+python main.py add "Task 1"
+
+# to update a task
+python main.py update 1 "Updated task 1"
+
+# to mark a task as done
+python main.py mark-done 1
+
+# to mark a task as in-progress
+python main.py mark-in-progress 1
+
+# to mark a task as a todo
+python main.py mark-todo 1
+
+# to list all tasks
+python main.py list
+
+# to list all tasks that are done
+python main.py list done
+
+# to list all tasks that are in-progress
+python main.py list in-progress
+
+# to list all TO-DOs
+python main.py list todo
+
+# to delete a task
+python main.py delete 1
+```
