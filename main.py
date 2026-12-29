@@ -55,7 +55,7 @@ def add(task) -> None:
     print(f"Task added successfully (ID: {id})")
     task_py.append(current_task)
 
-    write_json(tasks)  
+    write_json(task_py)  
 
 
 def list_task(status) -> None:
