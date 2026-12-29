@@ -1,12 +1,12 @@
 from setuptools import setup, find_packages
 
 setup(
-    name="main",
+    name="Task Tracker",
     version="0.1",
-    py_modules=["main"],
+    py_modules=["tasktracker"],
     entry_points={
         "console_scripts": [
-            "main=main:main",
+            "tasktracker=tasktracker:main",
         ],
     },
     author="Mishal",
